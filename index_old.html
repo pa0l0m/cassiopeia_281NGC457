@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <meta charset="utf-8">
+  <title>Cassiopeia Widefield Mosaic</title>
+  <meta name="robots" content="noindex,nofollow">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
+    <style>
+    html, body {
+        width:100%;
+        height:100%;
+        margin:0;
+        overflow:hidden;
+        background:black;
+    }
+    #viewer {
+        width:100%;
+        height:100%;
+    }
+    #title {
+    position:absolute;
+    bottom:10px;
+    left:10px;
+    z-index:1000;
+    color:white;
+    background:rgba(0,0,0,0.5);
+    padding:10px;
+    border-radius:5px;
+    font-family:Arial;
+}
+    </style>
+  </head>
+<body>
+  <div id="title">
+  Cassiopeia Mosaic<br>
+  Captured and Processed by Pa0l0m
+  </div>
+  <div id="viewer"></div>
+    <script>
+    OpenSeadragon({
+        id: "viewer",
+        prefixUrl:
+        "https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/images/",
+        tileSources: "Cassiopeia_Web_Mosiac.dzi",
+        showNavigator: true,
+        navigatorPosition: "BOTTOM_RIGHT",
+        animationTime: 1.2,
+        blendTime: 0.1,
+        constrainDuringPan: true,
+        visibilityRatio: 1.0,
+        minZoomLevel: 0.5
+    });
+    </script>
+</body>
+</html>
