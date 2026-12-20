@@ -72,8 +72,11 @@ body {
 <body>
 <div id="archiveContainer">
 <select id="archiveSelector">
+<option value="Cassiopeia_Web_Mosiac_20261220.dzi">
+Current Mosaic - 20 Dec 2026
+</option>
 <option value="Cassiopeia_Web_Mosiac_20261205.dzi">
-Current Mosaic
+05 Dec 2026
 </option>
 <option value="Cassiopeia_Web_Mosiac_20261122.dzi">
 22 Nov 2026
@@ -85,13 +88,18 @@ Over 2000 individual photos
 </div>
 <div id="credit">
 Cassiopeia Mosaic<br>
-Captured & Processed by Pa0l0m<br>
+Captured & Processed by Paul.
+Instagram - @pmachin_astro<br>
 </div>
 <div id="viewer"></div>
 <script>
 /* Information displayed when a version is selected */
 
 const imageData = {
+"Cassiopeia_Web_Mosiac_20261220.dzi":
+"Current Integration: 30 Hours"
+"Photo is completely unedited",
+
 "Cassiopeia_Web_Mosiac_20261205.dzi":
 "Current Integration: 15 Hours",
 
@@ -103,7 +111,7 @@ const viewer = OpenSeadragon({
 id: "viewer",
 prefixUrl:
 "https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/images/",
-tileSources: "Cassiopeia_Web_Mosiac_20261205.dzi",
+tileSources: "Cassiopeia_Web_Mosiac_20261220.dzi",
 showNavigator: true,
 navigatorPosition: "BOTTOM_RIGHT",
 animationTime: 1.2,
